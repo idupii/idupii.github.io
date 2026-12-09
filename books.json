@@ -1,0 +1,14 @@
+{
+  "generatedAt": "示例数据",
+  "books": [
+    { "path": "books/计算机/深入理解计算机系统.pdf", "size": 28431021 },
+    { "path": "books/计算机/算法导论.pdf", "size": 45219840 },
+    { "path": "books/计算机/设计模式.azw3", "size": 3670016 },
+    { "path": "books/文学/百年孤独.epub", "size": 1258291 },
+    { "path": "books/文学/活着.txt", "size": 342101 },
+    { "path": "books/历史/万历十五年.pdf", "size": 8912896 },
+    { "path": "books/历史/全球通史.pdf", "size": 16777216 },
+    { "path": "books/数学/几何原本.pdf", "size": 6291456 },
+    { "path": "books/经济学/国富论.mobi", "size": 2097152 }
+  ]
+}
